@@ -1,0 +1,106 @@
+{
+  "patients": [
+    {
+      "id": "p_1781799748231_at80s",
+      "tokenNumber": 1,
+      "name": "Pt1",
+      "phoneNumber": "",
+      "status": "done",
+      "joinedAt": 1781799748231,
+      "consultStartedAt": 1781799268235,
+      "consultEndedAt": 1781799748235
+    },
+    {
+      "id": "p_1781799748232_dl48m",
+      "tokenNumber": 2,
+      "name": "Pt2",
+      "phoneNumber": "",
+      "status": "done",
+      "joinedAt": 1781799748232,
+      "consultStartedAt": 1781799748235,
+      "consultEndedAt": 1781799898129,
+      "estimatedWaitMinutes": 10
+    },
+    {
+      "id": "p_1781799748233_j6j7a",
+      "tokenNumber": 3,
+      "name": "Pt3",
+      "phoneNumber": "",
+      "status": "done",
+      "joinedAt": 1781799748233,
+      "consultStartedAt": 1781799898129,
+      "consultEndedAt": 1781799905887,
+      "estimatedWaitMinutes": 7
+    },
+    {
+      "id": "p_1781799878756_qk8qr",
+      "tokenNumber": 4,
+      "name": "Kartik Shah",
+      "phoneNumber": "",
+      "status": "done",
+      "joinedAt": 1781799878756,
+      "consultStartedAt": 1781799905887,
+      "consultEndedAt": 1781800175509,
+      "estimatedWaitMinutes": 7
+    },
+    {
+      "id": "p_1781800161501_zur5o",
+      "tokenNumber": 5,
+      "name": "Sam",
+      "phoneNumber": "1234567890",
+      "status": "done",
+      "joinedAt": 1781800161501,
+      "consultStartedAt": 1781800175509,
+      "consultEndedAt": 1781931400317,
+      "estimatedWaitMinutes": 2
+    },
+    {
+      "id": "p_1781931391679_qw0j7",
+      "tokenNumber": 6,
+      "name": "John Doe",
+      "phoneNumber": "",
+      "status": "done",
+      "joinedAt": 1781931391680,
+      "consultStartedAt": 1781931400317,
+      "consultEndedAt": 1781933105598,
+      "estimatedWaitMinutes": 0
+    },
+    {
+      "id": "p_1781932937250_y9s3b",
+      "tokenNumber": 7,
+      "name": "Jane Doe",
+      "phoneNumber": "",
+      "status": "done",
+      "joinedAt": 1781932937250,
+      "consultStartedAt": 1781933105598,
+      "consultEndedAt": 1781933144464,
+      "estimatedWaitMinutes": 240
+    },
+    {
+      "id": "p_1781933053611_kw6f8",
+      "tokenNumber": 8,
+      "name": "Bob Smith",
+      "phoneNumber": "",
+      "status": "current",
+      "joinedAt": 1781933053611,
+      "consultStartedAt": 1781933144464,
+      "consultEndedAt": null,
+      "estimatedWaitMinutes": 271
+    }
+  ],
+  "currentPatientId": "p_1781933053611_kw6f8",
+  "avgConsultTimeMinutes": 10,
+  "recentConsultDurations": [
+    0.1293,
+    4.4937,
+    2187.0801333333334,
+    28.42135,
+    0.6477666666666667
+  ],
+  "nextTokenNumber": 9,
+  "analytics": {
+    "totalProcessed": 6,
+    "blendedAvgMinutes": 270.7,
+    "historicalAvgMinutes": 371.8
+  }
+}
